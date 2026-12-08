@@ -1,0 +1,39 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "EOCM AGB service coverage (Vichada, Colombia)",
+        "valid_data_share": 0.9996
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -70.08961273897108,
+              4.632881414789608
+            ],
+            [
+              -67.6207728436254,
+              4.632881414789608
+            ],
+            [
+              -67.6207728436254,
+              6.278145857654512
+            ],
+            [
+              -70.08961273897108,
+              6.278145857654512
+            ],
+            [
+              -70.08961273897108,
+              4.632881414789608
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
