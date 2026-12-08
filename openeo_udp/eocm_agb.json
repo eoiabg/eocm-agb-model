@@ -965,17 +965,195 @@
                 "data": {
                   "from_parameter": "data"
                 },
+                "index": 2
+              }
+            },
+            "arrayelement10": {
+              "process_id": "array_element",
+              "arguments": {
+                "data": {
+                  "from_parameter": "data"
+                },
+                "index": 0
+              }
+            },
+            "isvalid1": {
+              "process_id": "is_valid",
+              "arguments": {
+                "x": {
+                  "from_node": "arrayelement10"
+                }
+              }
+            },
+            "if1": {
+              "process_id": "if",
+              "arguments": {
+                "accept": {
+                  "from_node": "arrayelement8"
+                },
+                "reject": {
+                  "from_node": "arrayelement9"
+                },
+                "value": {
+                  "from_node": "isvalid1"
+                }
+              }
+            },
+            "arrayelement11": {
+              "process_id": "array_element",
+              "arguments": {
+                "data": {
+                  "from_parameter": "data"
+                },
                 "index": 1
+              }
+            },
+            "arrayelement12": {
+              "process_id": "array_element",
+              "arguments": {
+                "data": {
+                  "from_parameter": "data"
+                },
+                "index": 3
+              }
+            },
+            "arrayelement13": {
+              "process_id": "array_element",
+              "arguments": {
+                "data": {
+                  "from_parameter": "data"
+                },
+                "index": 1
+              }
+            },
+            "isvalid2": {
+              "process_id": "is_valid",
+              "arguments": {
+                "x": {
+                  "from_node": "arrayelement13"
+                }
+              }
+            },
+            "if2": {
+              "process_id": "if",
+              "arguments": {
+                "accept": {
+                  "from_node": "arrayelement11"
+                },
+                "reject": {
+                  "from_node": "arrayelement12"
+                },
+                "value": {
+                  "from_node": "isvalid2"
+                }
+              }
+            },
+            "arrayelement14": {
+              "process_id": "array_element",
+              "arguments": {
+                "data": {
+                  "from_parameter": "data"
+                },
+                "index": 2
+              }
+            },
+            "arrayelement15": {
+              "process_id": "array_element",
+              "arguments": {
+                "data": {
+                  "from_parameter": "data"
+                },
+                "index": 0
+              }
+            },
+            "arrayelement16": {
+              "process_id": "array_element",
+              "arguments": {
+                "data": {
+                  "from_parameter": "data"
+                },
+                "index": 2
+              }
+            },
+            "isvalid3": {
+              "process_id": "is_valid",
+              "arguments": {
+                "x": {
+                  "from_node": "arrayelement16"
+                }
+              }
+            },
+            "if3": {
+              "process_id": "if",
+              "arguments": {
+                "accept": {
+                  "from_node": "arrayelement14"
+                },
+                "reject": {
+                  "from_node": "arrayelement15"
+                },
+                "value": {
+                  "from_node": "isvalid3"
+                }
+              }
+            },
+            "arrayelement17": {
+              "process_id": "array_element",
+              "arguments": {
+                "data": {
+                  "from_parameter": "data"
+                },
+                "index": 3
+              }
+            },
+            "arrayelement18": {
+              "process_id": "array_element",
+              "arguments": {
+                "data": {
+                  "from_parameter": "data"
+                },
+                "index": 1
+              }
+            },
+            "arrayelement19": {
+              "process_id": "array_element",
+              "arguments": {
+                "data": {
+                  "from_parameter": "data"
+                },
+                "index": 3
+              }
+            },
+            "isvalid4": {
+              "process_id": "is_valid",
+              "arguments": {
+                "x": {
+                  "from_node": "arrayelement19"
+                }
+              }
+            },
+            "if4": {
+              "process_id": "if",
+              "arguments": {
+                "accept": {
+                  "from_node": "arrayelement17"
+                },
+                "reject": {
+                  "from_node": "arrayelement18"
+                },
+                "value": {
+                  "from_node": "isvalid4"
+                }
               }
             },
             "subtract8": {
               "process_id": "subtract",
               "arguments": {
                 "x": {
-                  "from_node": "arrayelement8"
+                  "from_node": "if1"
                 },
                 "y": {
-                  "from_node": "arrayelement9"
+                  "from_node": "if2"
                 }
               }
             },
@@ -983,7 +1161,7 @@
               "process_id": "divide",
               "arguments": {
                 "x": {
-                  "from_node": "arrayelement8"
+                  "from_node": "if1"
                 },
                 "y": 10
               }
@@ -1001,7 +1179,7 @@
               "process_id": "divide",
               "arguments": {
                 "x": {
-                  "from_node": "arrayelement9"
+                  "from_node": "if2"
                 },
                 "y": 10
               }
@@ -1099,32 +1277,14 @@
                 }
               }
             },
-            "arrayelement10": {
-              "process_id": "array_element",
-              "arguments": {
-                "data": {
-                  "from_parameter": "data"
-                },
-                "index": 2
-              }
-            },
-            "arrayelement11": {
-              "process_id": "array_element",
-              "arguments": {
-                "data": {
-                  "from_parameter": "data"
-                },
-                "index": 3
-              }
-            },
             "subtract10": {
               "process_id": "subtract",
               "arguments": {
                 "x": {
-                  "from_node": "arrayelement10"
+                  "from_node": "if3"
                 },
                 "y": {
-                  "from_node": "arrayelement11"
+                  "from_node": "if4"
                 }
               }
             },
@@ -1132,7 +1292,7 @@
               "process_id": "divide",
               "arguments": {
                 "x": {
-                  "from_node": "arrayelement10"
+                  "from_node": "if3"
                 },
                 "y": 10
               }
@@ -1150,7 +1310,7 @@
               "process_id": "divide",
               "arguments": {
                 "x": {
-                  "from_node": "arrayelement11"
+                  "from_node": "if4"
                 },
                 "y": 10
               }
@@ -1253,6 +1413,18 @@
               "arguments": {
                 "data": [
                   {
+                    "from_node": "if1"
+                  },
+                  {
+                    "from_node": "if2"
+                  },
+                  {
+                    "from_node": "if3"
+                  },
+                  {
+                    "from_node": "if4"
+                  },
+                  {
                     "from_node": "subtract8"
                   },
                   {
@@ -1277,17 +1449,6 @@
                     "from_node": "divide19"
                   }
                 ]
-              }
-            },
-            "arrayconcat2": {
-              "process_id": "array_concat",
-              "arguments": {
-                "array1": {
-                  "from_parameter": "data"
-                },
-                "array2": {
-                  "from_node": "arraycreate2"
-                }
               },
               "result": true
             }
@@ -1343,7 +1504,7 @@
         "spatial_extent": {
           "from_parameter": "spatial_extent"
         },
-        "url": "https://github.com/eoiabg/eocm-agb-model/releases/download/alos2-vichada-v2/alos2_features_vichada_v2_item.json"
+        "url": "https://github.com/eoiabg/eocm-agb-model/releases/download/alos2-vichada-v3/alos2_features_vichada_v3_item.json"
       }
     },
     "resamplecubespatial2": {
@@ -1595,7 +1756,7 @@
                   "from_parameter": "data"
                 },
                 "runtime": "Python",
-                "udf": "\"\"\"\nopenEO UDF: AGB prediction with RF (ONNX) + isotonic calibration.\n\nInput cube : dims (bands, y, x) or (t, bands, y, x), float, band labels must\n             include every name in context[\"feature_columns\"] (any order).\nOutput     : same dims without \"bands\" -> one AGB value per pixel (Mg/ha).\n\nIntended use (reduce over the bands dimension):\n    udf = openeo.UDF.from_file(\"udf_agb_predict.py\", context={...})\n    agb = feature_cube.reduce_dimension(dimension=\"bands\", reducer=udf)\n\ncontext keys:\n    feature_columns : list[str]  model input order (rf_feature_columns.json)\n    calibrator      : dict       contents of rf_calibrator.json\n    model_url       : str        HTTPS URL of rf_model.onnx   (backend)\n    model_path      : str        local path to rf_model.onnx  (local testing;\n                                 takes precedence over model_url)\n    nodata          : float      optional numeric nodata value to mask\n\nDependencies: onnxruntime is NOT part of the backend environment. In the UDP it\nis provided by the job option \"udf-dependency-archives\" (set as\ndefault_job_options in the process definition), which unpacks the archive into\nthe folder \"onnx_deps\" in the worker's working directory.\n\"\"\"\n\nimport functools\nimport os\nimport sys\nimport tempfile\nimport urllib.request\n\nimport numpy as np\nimport xarray as xr\n\n_BATCH_ROWS = 1_000_000  # pixels per ONNX call, limits peak memory\n\n\ndef _get_model_path(context: dict) -> str:\n    \"\"\"Return a local path to the ONNX model, downloading it once per worker.\"\"\"\n    if context.get(\"model_path\"):\n        return context[\"model_path\"]\n\n    url = context[\"model_url\"]\n    cache_dir = os.path.join(tempfile.gettempdir(), \"agb_model_cache\")\n    os.makedirs(cache_dir, exist_ok=True)\n    local = os.path.join(cache_dir, os.path.basename(url.split(\"?\")[0]))\n    if not os.path.exists(local):\n        tmp = f\"{local}.part{os.getpid()}\"\n        urllib.request.urlretrieve(url, tmp)\n        os.replace(tmp, local)  # atomic: parallel workers never see a partial file\n    return local\n\n\n_DEPS_DIR = \"onnx_deps\"   # folder name after \"#\" in udf-dependency-archives\n\n\ndef _import_onnxruntime():\n    \"\"\"\n    Import onnxruntime from the dependency archive (folder \"onnx_deps\"),\n    or from the local environment when testing outside openEO.\n    \"\"\"\n    if os.path.isdir(_DEPS_DIR) and _DEPS_DIR not in sys.path:\n        sys.path.insert(0, _DEPS_DIR)\n    try:\n        import onnxruntime as ort\n    except ImportError as exc:\n        raise ImportError(\n            \"onnxruntime not found. In openEO it must be provided with the job option \"\n            \"'udf-dependency-archives' (folder '#onnx_deps'); locally: pip install onnxruntime\"\n        ) from exc\n    try:\n        from openeo.udf import inspect\n        inspect(message=f\"onnxruntime {ort.__version__} loaded from {os.path.dirname(ort.__file__)}\")\n    except Exception:\n        pass\n    return ort\n\n\n@functools.lru_cache(maxsize=2)\ndef _get_session(path: str):\n    \"\"\"Create the ONNX session once per process and reuse it for every chunk.\"\"\"\n    ort = _import_onnxruntime()\n\n    opts = ort.SessionOptions()\n    # Executors already run in parallel; avoid thread oversubscription\n    opts.intra_op_num_threads = 1\n    opts.inter_op_num_threads = 1\n    return ort.InferenceSession(path, sess_options=opts,\n                                providers=[\"CPUExecutionProvider\"])\n\n\ndef _calibrate(y_raw: np.ndarray, calib: dict) -> np.ndarray:\n    \"\"\"Reproduce sklearn IsotonicRegression.predict with numpy only.\"\"\"\n    x_t = np.asarray(calib[\"x_thresholds\"], dtype=np.float64)\n    y_t = np.asarray(calib[\"y_thresholds\"], dtype=np.float64)\n    y = np.interp(y_raw.astype(np.float64), x_t, y_t)\n    if calib.get(\"out_of_bounds\") == \"nan\":\n        y = np.where((y_raw < x_t[0]) | (y_raw > x_t[-1]), np.nan, y)\n    return y.astype(np.float32)\n\n\ndef apply_datacube(cube: xr.DataArray, context: dict) -> xr.DataArray:\n    feats = list(context[\"feature_columns\"])\n\n    # 1) Order bands by NAME to match the model's training order\n    labels = [str(b) for b in cube.coords[\"bands\"].values]\n    missing = [f for f in feats if f not in labels]\n    if missing:\n        raise ValueError(f\"Missing bands in input cube: {missing}. Got: {labels}\")\n    cube = cube.sel(bands=feats)\n\n    # 2) Flatten to (pixels, features)\n    other_dims = [d for d in cube.dims if d != \"bands\"]\n    arr = cube.transpose(*other_dims, \"bands\").values.astype(np.float32)\n    out_shape = arr.shape[:-1]\n    X = arr.reshape(-1, len(feats))\n\n    # 3) Mask invalid pixels\n    valid = np.isfinite(X).all(axis=1)\n    nodata = context.get(\"nodata\")\n    if nodata is not None:\n        valid &= ~(X == nodata).any(axis=1)\n\n    # 4) Predict valid pixels only: RF (ONNX) -> isotonic calibration\n    out = np.full(X.shape[0], np.nan, dtype=np.float32)\n    valid_idx = np.flatnonzero(valid)\n    if valid_idx.size:\n        sess = _get_session(_get_model_path(context))\n        input_name = sess.get_inputs()[0].name\n        for start in range(0, valid_idx.size, _BATCH_ROWS):\n            rows = valid_idx[start:start + _BATCH_ROWS]\n            raw = sess.run(None, {input_name: X[rows]})[0].ravel()\n            out[rows] = _calibrate(raw, context[\"calibrator\"])\n\n    coords = {d: cube.coords[d] for d in other_dims if d in cube.coords}\n    return xr.DataArray(out.reshape(out_shape), dims=other_dims,\n                        coords=coords, name=\"AGB\")\n"
+                "udf": "\"\"\"\nopenEO UDF: AGB prediction with RF (ONNX) + bias calibration.\n\nInput cube : dims (bands, y, x) or (t, bands, y, x), float, band labels must\n             include every name in context[\"feature_columns\"] (any order).\nOutput     : same dims without \"bands\" -> one AGB value per pixel (Mg/ha).\n\nIntended use (reduce over the bands dimension):\n    udf = openeo.UDF.from_file(\"udf_agb_predict.py\", context={...})\n    agb = feature_cube.reduce_dimension(dimension=\"bands\", reducer=udf)\n\ncontext keys:\n    feature_columns : list[str]  model input order (rf_feature_columns.json)\n    calibrator      : dict       contents of rf_calibrator.json\n    model_url       : str        HTTPS URL of rf_model.onnx   (backend)\n    model_path      : str        local path to rf_model.onnx  (local testing;\n                                 takes precedence over model_url)\n    nodata          : float      optional numeric nodata value to mask\n\nDependencies: onnxruntime is NOT part of the backend environment. In the UDP it\nis provided by the job option \"udf-dependency-archives\" (set as\ndefault_job_options in the process definition), which unpacks the archive into\nthe folder \"onnx_deps\" in the worker's working directory.\n\"\"\"\n\nimport functools\nimport os\nimport sys\nimport tempfile\nimport urllib.request\n\nimport numpy as np\nimport xarray as xr\n\n_BATCH_ROWS = 1_000_000  # pixels per ONNX call, limits peak memory\n\n\ndef _get_model_path(context: dict) -> str:\n    \"\"\"Return a local path to the ONNX model, downloading it once per worker.\"\"\"\n    if context.get(\"model_path\"):\n        return context[\"model_path\"]\n\n    url = context[\"model_url\"]\n    cache_dir = os.path.join(tempfile.gettempdir(), \"agb_model_cache\")\n    os.makedirs(cache_dir, exist_ok=True)\n    local = os.path.join(cache_dir, os.path.basename(url.split(\"?\")[0]))\n    if not os.path.exists(local):\n        tmp = f\"{local}.part{os.getpid()}\"\n        urllib.request.urlretrieve(url, tmp)\n        os.replace(tmp, local)  # atomic: parallel workers never see a partial file\n    return local\n\n\n_DEPS_DIR = \"onnx_deps\"   # folder name after \"#\" in udf-dependency-archives\n\n\ndef _import_onnxruntime():\n    \"\"\"\n    Import onnxruntime from the dependency archive (folder \"onnx_deps\"),\n    or from the local environment when testing outside openEO.\n    \"\"\"\n    if os.path.isdir(_DEPS_DIR) and _DEPS_DIR not in sys.path:\n        sys.path.insert(0, _DEPS_DIR)\n    try:\n        import onnxruntime as ort\n    except ImportError as exc:\n        raise ImportError(\n            \"onnxruntime not found. In openEO it must be provided with the job option \"\n            \"'udf-dependency-archives' (folder '#onnx_deps'); locally: pip install onnxruntime\"\n        ) from exc\n    try:\n        from openeo.udf import inspect\n        inspect(message=f\"onnxruntime {ort.__version__} loaded from {os.path.dirname(ort.__file__)}\")\n    except Exception:\n        pass\n    return ort\n\n\n@functools.lru_cache(maxsize=2)\ndef _get_session(path: str):\n    \"\"\"Create the ONNX session once per process and reuse it for every chunk.\"\"\"\n    ort = _import_onnxruntime()\n\n    opts = ort.SessionOptions()\n    # Executors already run in parallel; avoid thread oversubscription\n    opts.intra_op_num_threads = 1\n    opts.inter_op_num_threads = 1\n    return ort.InferenceSession(path, sess_options=opts,\n                                providers=[\"CPUExecutionProvider\"])\n\n\ndef _calibrate(y_raw: np.ndarray, calib: dict) -> np.ndarray:\n    \"\"\"Reproduce sklearn IsotonicRegression.predict with numpy only.\"\"\"\n    x_t = np.asarray(calib[\"x_thresholds\"], dtype=np.float64)\n    y_t = np.asarray(calib[\"y_thresholds\"], dtype=np.float64)\n    y = np.interp(y_raw.astype(np.float64), x_t, y_t)\n    if calib.get(\"out_of_bounds\") == \"nan\":\n        y = np.where((y_raw < x_t[0]) | (y_raw > x_t[-1]), np.nan, y)\n    return y.astype(np.float32)\n\n\ndef apply_datacube(cube: xr.DataArray, context: dict) -> xr.DataArray:\n    feats = list(context[\"feature_columns\"])\n\n    # 1) Order bands by NAME to match the model's training order\n    labels = [str(b) for b in cube.coords[\"bands\"].values]\n    missing = [f for f in feats if f not in labels]\n    if missing:\n        raise ValueError(f\"Missing bands in input cube: {missing}. Got: {labels}\")\n    cube = cube.sel(bands=feats)\n\n    # 2) Flatten to (pixels, features)\n    other_dims = [d for d in cube.dims if d != \"bands\"]\n    arr = cube.transpose(*other_dims, \"bands\").values.astype(np.float32)\n    out_shape = arr.shape[:-1]\n    X = arr.reshape(-1, len(feats))\n\n    # 3) Mask invalid pixels\n    valid = np.isfinite(X).all(axis=1)\n    nodata = context.get(\"nodata\")\n    if nodata is not None:\n        valid &= ~(X == nodata).any(axis=1)\n\n    # 4) Predict valid pixels only: RF (ONNX) -> calibration (lookup table)\n    out = np.full(X.shape[0], np.nan, dtype=np.float32)\n    valid_idx = np.flatnonzero(valid)\n    if valid_idx.size:\n        sess = _get_session(_get_model_path(context))\n        input_name = sess.get_inputs()[0].name\n        for start in range(0, valid_idx.size, _BATCH_ROWS):\n            rows = valid_idx[start:start + _BATCH_ROWS]\n            raw = sess.run(None, {input_name: X[rows]})[0].ravel()\n            out[rows] = _calibrate(raw, context[\"calibrator\"])\n\n    coords = {d: cube.coords[d] for d in other_dims if d in cube.coords}\n    return xr.DataArray(out.reshape(out_shape), dims=other_dims,\n                        coords=coords, name=\"AGB\")\n"
               },
               "result": true
             }
@@ -1629,7 +1790,7 @@
   },
   "id": "eocm_agb",
   "summary": "Aboveground biomass (AGB, t/ha) from Sentinel-1, Sentinel-2 and ALOS-2",
-  "description": "Estimates aboveground biomass (AGB) in t/ha at 30 m resolution with a Random Forest\nmodel (ONNX) and a bias calibration. The model uses 34 features:\nSentinel-1 and Sentinel-2 median composites and indices, computed on CDSE for the\nrequested period, plus six precomputed ALOS-2/PALSAR-2 features (HH, HV and four\nderived indices) loaded from a static STAC item.\n\n## Coverage\nThe service covers the EOCM study area in the Vichada department, Colombia\n(bbox -70.090, 4.633, -67.621, 6.278; about 50,000 km\u00b2). The area of interest\n(`spatial_extent`) must lie within this area. Coverage polygon: https://raw.githubusercontent.com/eoiabg/eocm-agb-model/main/openeo_udp/coverage_eocm_agb.geojson\n\n## Performance\nA batch job over a 3.5 km\u00b2 test area completed in under 4 minutes.\nCredit consumption is tracked by the APEx benchmark.\n\n## Limitations\n- The ALOS-2 features represent a fixed period (2025-12-09 to 2026-01-10);\n  `temporal_extent` applies to Sentinel-1 and Sentinel-2 only.\n- The model was trained on plantation plots; estimates outside plantation stands\n  (e.g. natural savanna, gallery forest, pasture) are extrapolations and not validated.\n- About 3 % of the study area is covered by a single ALOS-2 acquisition and may\n  show more speckle.\n- The Sentinel-1 speckle filter uses statistics per processing chunk.\n\n## Data credits\nContains modified Copernicus Sentinel data.\nContains modified JAXA ALOS-2/PALSAR-2 data (JAXA EORC).\n",
+  "description": "Estimates aboveground biomass (AGB) in t/ha at 30 m resolution with a Random Forest\nmodel (ONNX) and a bias calibration. The model uses 34 features:\nSentinel-1 and Sentinel-2 median composites and indices, computed on CDSE for the\nrequested period, plus six precomputed ALOS-2/PALSAR-2 features (HH, HV and four\nderived indices) loaded from a static STAC item.\n\n## Coverage\nThe service covers the EOCM study area in the Vichada department, Colombia\n(bbox -70.090, 4.633, -67.621, 6.278; about 50,000 km\u00b2). The area of interest\n(`spatial_extent`) must lie within this area. Coverage polygon: https://raw.githubusercontent.com/eoiabg/eocm-agb-model/main/openeo_udp/coverage_eocm_agb.geojson\n\n## Validation\nFor the same input features, the openEO output is identical to the prediction of\nthe original scikit-learn model (r = 1.000).\n\n## Performance\nA batch job over a 3.5 km\u00b2 test area completed in under 4 minutes.\nCredit consumption is tracked by the APEx benchmark.\n\n## Limitations\n- The ALOS-2 features represent a fixed period (2025-12-09 to 2026-01-10);\n  `temporal_extent` applies to Sentinel-1 and Sentinel-2 only.\n- The model was trained on plantation plots; estimates outside plantation stands\n  (e.g. natural savanna, gallery forest, pasture) are extrapolations and not validated.\n- About 3 % of the study area is covered by a single ALOS-2 acquisition and may\n  show more speckle.\n- Where only one Sentinel-1 orbit direction (ascending or descending) is available\n  in the requested period, its values are also used for the missing direction.\n- The Sentinel-1 speckle filter uses statistics per processing chunk.\n\n## Data credits\nContains modified Copernicus Sentinel data.\nContains modified JAXA ALOS-2/PALSAR-2 data (JAXA EORC).\n",
   "default_job_options": {
     "udf-dependency-archives": [
       "https://s3.waw3-1.cloudferro.com/swift/v1/project_dependencies/onnx_deps_python311.zip#onnx_deps"
